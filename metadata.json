@@ -1,0 +1,6 @@
+{
+  "name": "Hearth — Family Frame & Calendar Dashboard",
+  "description": "A serene Samsung Frame TV and Chromecast household dashboard uniting shared Google Calendars and grocery lists in a gallery-grade interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
